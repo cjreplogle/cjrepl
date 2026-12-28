@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Page not found</title>
+<script>
+// cjre.pl/ogle/tree/<anything> opens the family tree, which reads the word after # once it is unlocked.
+// No names are kept here, and every word is treated the same, so this page says nothing about who is in the tree.
+const m=location.pathname.match(/^\/ogle\/tree\/([^\/]+)\/?$/i);
+if(m)location.replace('/ogle/tree/#'+m[1].toLowerCase());
+</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;background:#111;color:#fff;font:18px/1.5 Georgia,"Times New Roman",serif}h1{font-size:28px;margin:0 0 8px}p{margin:0}a{color:inherit}</style>
+</head><body><h1>Page not found</h1><p><a href="/">cjre.pl</a></p></body></html>
